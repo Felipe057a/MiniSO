@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channel name="xfce4-desktop" version="1.0">
+  <property name="background" type="empty">
+    <property name="screen0" type="empty">
+      <property name="monitor0" type="empty">
+        <property name="image-path" type="string" value="/usr/share/backgrounds/terreoos.svg"/>
+        <property name="last-image" type="string" value="/usr/share/backgrounds/terreoos.svg"/>
+        <property name="image-style" type="uint" value="15"/>
+        <property name="color-style" type="uint" value="0"/>
+      </property>
+    </property>
+  </property>
+  <property name="general" type="empty">
+    <property name="icon-size" type="uint" value="48"/>
+    <property name="icon-type" type="uint" value="0"/>
+    <property name="icon-sort" type="uint" value="0"/>
+  </property>
+</channel>

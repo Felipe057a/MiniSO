@@ -1,0 +1,7 @@
+#!/bin/sh
+echo "TerreoOS Ollama"
+ollama list
+echo
+echo "Baixar modelo: ollama pull smollm2:135m"
+echo "Serviço: systemctl status ollama"
+exec bash

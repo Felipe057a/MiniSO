@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Terreo AI
+Comment=Assistente de IA local com Ollama
+Exec=terreo-ai
+Icon=terreoos
+Terminal=false
+Categories=Utility;Development;
+Keywords=IA;inteligência artificial;Ollama;assistant;
